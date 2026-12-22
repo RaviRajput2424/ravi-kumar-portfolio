@@ -194,3 +194,6 @@ footer{padding:34px 0 20px;margin-top:64px}
 @media(max-width:800px){.mobile-contact-bar{bottom:calc(52px + env(safe-area-inset-bottom))}body{padding-bottom:calc(116px + env(safe-area-inset-bottom))}}
 
 @media(max-width:800px){.mobile-contact-bar{bottom:calc(60px + env(safe-area-inset-bottom))}body{padding-bottom:calc(124px + env(safe-area-inset-bottom))}}
+
+/* Clean mobile navigation */
+.mobile-contact-bar{display:none !important}.quote-short{display:none}.site-header nav a.mobile-nav-whatsapp{display:none}@media(max-width:800px){body{padding-bottom:60px !important}.nav-actions{gap:6px}.nav-actions .button{display:inline-flex;padding:8px 10px;min-height:44px;font-size:.8rem}.quote-full{display:none}.quote-short{display:inline}.menu-toggle{padding:0 7px;min-width:44px}.site-header nav.open a.mobile-nav-whatsapp{display:flex}.nav-wrap{gap:7px}}@media(max-width:350px){.brand{font-size:.95rem;gap:5px}.brand-mark{width:30px;height:30px}.nav-actions .button{padding:7px}.nav-wrap{gap:5px}}
