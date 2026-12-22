@@ -190,3 +190,7 @@ footer{padding:34px 0 20px;margin-top:64px}
 }
 @media print{.mobile-contact-bar{display:none!important}body{padding-bottom:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+@media(max-width:800px){.mobile-contact-bar{bottom:calc(52px + env(safe-area-inset-bottom))}body{padding-bottom:calc(116px + env(safe-area-inset-bottom))}}
+
+@media(max-width:800px){.mobile-contact-bar{bottom:calc(60px + env(safe-area-inset-bottom))}body{padding-bottom:calc(124px + env(safe-area-inset-bottom))}}
