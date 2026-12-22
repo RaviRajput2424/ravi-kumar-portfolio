@@ -1,0 +1,105 @@
+name: RaviStack IndexNow
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.html"
+      - "sitemap.xml"
+      - ".github/workflows/indexnow.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Notify IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import subprocess
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlparse
+
+          base = "https://ravistack.netlify.app/"
+          key = "60c82ed6c851f2453a389587b586a96e"
+
+          changed = set(subprocess.check_output(
+              ["git", "diff", "--name-only",
+               os.environ["BEFORE"], "HEAD"],
+              text=True
+          ).splitlines())
+
+          sitemap = ET.parse("sitemap.xml")
+          pages = {}
+
+          for element in sitemap.findall(".//{*}loc"):
+              url = element.text
+              if urlparse(url).netloc != "ravistack.netlify.app":
+                  continue
+              file = urlparse(url).path.lstrip("/") or "index.html"
+
+              if file in changed and Path(file).is_file():
+                  pages[url] = Path(file)
+
+          if not pages:
+              print("No changed public HTML pages.")
+              raise SystemExit(0)
+
+          def normalize(data):
+              return data.replace(b"\r\n", b"\n")
+
+          for attempt in range(12):
+              try:
+                  with urllib.request.urlopen(
+                      base + key + ".txt", timeout=10
+                  ) as response:
+                      assert response.read().decode().strip() == key
+
+                  for url, file in pages.items():
+                      with urllib.request.urlopen(
+                          url, timeout=10
+                      ) as response:
+                          assert normalize(response.read()) == normalize(
+                              file.read_bytes()
+                          )
+
+                  break
+              except Exception:
+                  if attempt == 11:
+                      raise RuntimeError("Updated pages not verified live")
+                  time.sleep(20)
+
+          payload = {
+              "host": "ravistack.netlify.app",
+              "key": key,
+              "keyLocation": base + key + ".txt",
+              "urlList": sorted(pages)
+          }
+
+          request = urllib.request.Request(
+              "https://www.bing.com/indexnow",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json; charset=utf-8"}
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print("IndexNow HTTP:", response.status)
+              print("URLs notified:", len(pages))
+          PY
