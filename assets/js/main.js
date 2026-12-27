@@ -17,6 +17,7 @@
     document.querySelectorAll('[data-category]').forEach(card=>{card.hidden=button.dataset.filter!=='All'&&card.dataset.category!==button.dataset.filter});
   }));
   const form=document.getElementById('enquiry');
+  if(form){const selected=new URLSearchParams(location.search).get('service');const values={web:'Web development',mobile:'Mobile app development',ecommerce:'E-commerce development',api:'API & business integrations',cloud:'Cloud & VPS deployment',fix:'Maintenance & optimization'};const service=document.getElementById('service');if(service&&Object.prototype.hasOwnProperty.call(values,selected))service.value=values[selected];}
   if(form)form.addEventListener('submit',e=>{e.preventDefault();const get=id=>document.getElementById(id).value.trim();const msg=`Hello Ravi,\n\nName: ${get('client-name')}\nEmail: ${get('client-email')}\nService: ${get('service')}\nBudget: ${get('budget')||'To discuss'}\n\nRequirements:\n${get('details')}`;if(e.submitter?.value==='whatsapp'){window.open('https://wa.me/918210115031?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer')}else{location.href='mailto:kumarravi24012002@gmail.com?subject='+encodeURIComponent('Project enquiry: '+get('service'))+'&body='+encodeURIComponent(msg)}});
   const print=document.getElementById('print-resume');if(print)print.addEventListener('click',()=>window.print());
 })();

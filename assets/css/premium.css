@@ -271,3 +271,6 @@ section.home-hero .portrait-note .dot{flex:0 0 8px}
  section.home-hero .hero-links{gap:3px 8px}
 }
 /* End RaviStack final homepage refinement */
+
+/* Discovery and service detail sections — same design tokens */
+.discovery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px}.discovery-proof p{margin-bottom:16px}.discovery-faq details+details{border-top:1px solid var(--line)}.discovery-faq summary{cursor:pointer;font-weight:650;padding:16px 0;line-height:1.35}.discovery-faq details:first-child summary{padding-top:2px}.discovery-faq details p{margin:0 0 16px}.guide-content h3{margin-top:22px}.guide-content p{max-width:76ch}.discovery-section .actions{flex-wrap:wrap}
