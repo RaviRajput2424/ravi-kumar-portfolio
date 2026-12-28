@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://ravistack.netlify.app/sitemap.xml
+Sitemap: https://ravistack.pages.dev/sitemap.xml

@@ -1,2 +1,352 @@
 [build]
   publish = "."
+
+
+[[redirects]]
+  from = "/"
+  to = "https://ravistack.pages.dev/"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/about"
+  to = "https://ravistack.pages.dev/about"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/about.html"
+  to = "https://ravistack.pages.dev/about"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/api-development"
+  to = "https://ravistack.pages.dev/api-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/api-development.html"
+  to = "https://ravistack.pages.dev/api-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/astro-buddy"
+  to = "https://ravistack.pages.dev/astro-buddy"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/astro-buddy.html"
+  to = "https://ravistack.pages.dev/astro-buddy"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/cloud"
+  to = "https://ravistack.pages.dev/cloud"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/cloud.html"
+  to = "https://ravistack.pages.dev/cloud"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/contact"
+  to = "https://ravistack.pages.dev/contact"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/contact.html"
+  to = "https://ravistack.pages.dev/contact"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/ecommerce"
+  to = "https://ravistack.pages.dev/ecommerce"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/ecommerce.html"
+  to = "https://ravistack.pages.dev/ecommerce"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/experience"
+  to = "https://ravistack.pages.dev/experience"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/experience.html"
+  to = "https://ravistack.pages.dev/experience"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/guides"
+  to = "https://ravistack.pages.dev/guides"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/guides.html"
+  to = "https://ravistack.pages.dev/guides"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/ikylin"
+  to = "https://ravistack.pages.dev/ikylin"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/ikylin.html"
+  to = "https://ravistack.pages.dev/ikylin"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/index.html"
+  to = "https://ravistack.pages.dev/"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm"
+  to = "https://ravistack.pages.dev/jobtm"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm.html"
+  to = "https://ravistack.pages.dev/jobtm"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm-android"
+  to = "https://ravistack.pages.dev/jobtm-android"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm-android.html"
+  to = "https://ravistack.pages.dev/jobtm-android"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm-ios"
+  to = "https://ravistack.pages.dev/jobtm-ios"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/jobtm-ios.html"
+  to = "https://ravistack.pages.dev/jobtm-ios"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/maintenance"
+  to = "https://ravistack.pages.dev/maintenance"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/maintenance.html"
+  to = "https://ravistack.pages.dev/maintenance"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/mobile-development"
+  to = "https://ravistack.pages.dev/mobile-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/mobile-development.html"
+  to = "https://ravistack.pages.dev/mobile-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/php-development"
+  to = "https://ravistack.pages.dev/php-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/php-development.html"
+  to = "https://ravistack.pages.dev/php-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/projects"
+  to = "https://ravistack.pages.dev/projects"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/projects.html"
+  to = "https://ravistack.pages.dev/projects"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/resume"
+  to = "https://ravistack.pages.dev/resume"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/resume.html"
+  to = "https://ravistack.pages.dev/resume"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/services"
+  to = "https://ravistack.pages.dev/services"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/services.html"
+  to = "https://ravistack.pages.dev/services"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/skills"
+  to = "https://ravistack.pages.dev/skills"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/skills.html"
+  to = "https://ravistack.pages.dev/skills"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/web-development"
+  to = "https://ravistack.pages.dev/web-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/web-development.html"
+  to = "https://ravistack.pages.dev/web-development"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/website-bug-fixing-guide"
+  to = "https://ravistack.pages.dev/website-bug-fixing-guide"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/website-bug-fixing-guide.html"
+  to = "https://ravistack.pages.dev/website-bug-fixing-guide"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/white-force"
+  to = "https://ravistack.pages.dev/white-force"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/white-force.html"
+  to = "https://ravistack.pages.dev/white-force"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/woocommerce-launch-checklist"
+  to = "https://ravistack.pages.dev/woocommerce-launch-checklist"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/woocommerce-launch-checklist.html"
+  to = "https://ravistack.pages.dev/woocommerce-launch-checklist"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/yoobuy"
+  to = "https://ravistack.pages.dev/yoobuy"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/yoobuy.html"
+  to = "https://ravistack.pages.dev/yoobuy"
+  status = 301
+  force = true

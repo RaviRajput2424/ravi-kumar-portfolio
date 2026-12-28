@@ -37,7 +37,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlparse
 
-          base = "https://ravistack.netlify.app/"
+          base = "https://ravistack.pages.dev/"
           key = "60c82ed6c851f2453a389587b586a96e"
 
           changed = set(subprocess.check_output(
@@ -51,9 +51,11 @@ jobs:
 
           for element in sitemap.findall(".//{*}loc"):
               url = element.text
-              if urlparse(url).netloc != "ravistack.netlify.app":
+              if urlparse(url).netloc != "ravistack.pages.dev":
                   continue
               file = urlparse(url).path.lstrip("/") or "index.html"
+              if not Path(file).is_file():
+                  file += ".html"
 
               if file in changed and Path(file).is_file():
                   pages[url] = Path(file)
@@ -87,7 +89,7 @@ jobs:
                   time.sleep(20)
 
           payload = {
-              "host": "ravistack.netlify.app",
+              "host": "ravistack.pages.dev",
               "key": key,
               "keyLocation": base + key + ".txt",
               "urlList": sorted(pages)
