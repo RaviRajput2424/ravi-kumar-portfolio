@@ -168,38 +168,408 @@
     }
 }
 </style>
+<style id="rs-mobile-v4">
+
+.rs-mobile-v3 {
+    padding-top:24px;
+}
+
+.rs-mobile-v3 .rs-v4-intro {
+    display:grid;
+    grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    align-items:center;
+    gap:32px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:22px;
+    padding:clamp(24px,3vw,40px);
+    box-shadow:var(--shadow);
+}
+
+.rs-v4-copy {
+    min-width:0;
+}
+
+.rs-v4-copy h1 {
+    font-size:clamp(2rem,3vw,2.85rem);
+    line-height:1.16;
+    letter-spacing:-.035em;
+    margin:12px 0 16px;
+}
+
+.rs-v4-description {
+    color:var(--sub);
+    font-size:1rem;
+    line-height:1.7;
+    max-width:570px;
+}
+
+.rs-v4-tech {
+    display:flex;
+    flex-wrap:wrap;
+    gap:7px;
+    margin-top:18px;
+}
+
+.rs-v4-tech span {
+    background:var(--soft);
+    color:var(--accent);
+    font-size:.8rem;
+    font-weight:650;
+    border-radius:6px;
+    padding:6px 10px;
+}
+
+.rs-mobile-v3 .rs-v4-fiverr {
+    background:#ffdb62;
+    color:#17243b;
+    border-color:#ffdb62;
+}
+
+.rs-v4-guide {
+    display:inline-block;
+    color:var(--accent);
+    margin-top:18px;
+    font-size:.9rem;
+    font-weight:650;
+}
+
+.rs-v4-visual {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    align-items:center;
+    gap:18px;
+    background:linear-gradient(145deg,var(--soft),var(--paper));
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:24px;
+}
+
+.rs-v4-device {
+    width:100%;
+    max-width:185px;
+    margin:auto;
+    background:#132139;
+    padding:7px;
+    border:2px solid #43546d;
+    border-radius:27px;
+    box-shadow:0 16px 30px #13213930;
+}
+
+.rs-v4-screen {
+    position:relative;
+    border-radius:19px;
+    background:#f4f7fc;
+    color:#132139;
+    overflow:hidden;
+    padding:8px;
+}
+
+.rs-v4-camera {
+    height:6px;
+    width:38px;
+    background:#132139;
+    border-radius:7px;
+    margin:0 auto 9px;
+}
+
+.rs-v4-appbar {
+    background:#1555bd;
+    border-radius:9px;
+    padding:13px 10px;
+    color:#fff;
+}
+
+.rs-v4-appbar strong {
+    display:block;
+    font-size:1rem;
+}
+
+.rs-v4-appbar span {
+    font-size:.62rem;
+    color:#d8e7ff;
+}
+
+.rs-v4-welcome {
+    padding:12px 4px;
+}
+
+.rs-v4-welcome strong {
+    display:block;
+    font-size:.83rem;
+}
+
+.rs-v4-welcome small {
+    font-size:.65rem;
+    color:#5c6c82;
+}
+
+.rs-v4-appcard {
+    background:#fff;
+    border:1px solid #e2e8f2;
+    border-left:3px solid #3975ce;
+    border-radius:9px;
+    padding:11px 9px;
+    margin-bottom:8px;
+}
+
+.rs-v4-appcard b {
+    display:block;
+    font-size:.76rem;
+}
+
+.rs-v4-appcard small {
+    display:block;
+    color:#56677d;
+    font-size:.62rem;
+    margin-top:3px;
+}
+
+.rs-v4-homebar {
+    width:42%;
+    height:4px;
+    border-radius:5px;
+    background:#9eacbd;
+    margin:12px auto 4px;
+}
+
+.rs-v4-stack {
+    display:grid;
+    gap:13px;
+    min-width:0;
+}
+
+.rs-v4-stackcard {
+    position:relative;
+    padding:14px 12px;
+    border:1px solid var(--line);
+    background:var(--paper);
+    border-radius:11px;
+    box-shadow:var(--shadow);
+}
+
+.rs-v4-stackcard:before {
+    content:"";
+    position:absolute;
+    right:100%;
+    top:50%;
+    width:12px;
+    border-top:2px solid #7ea8e6;
+}
+
+.rs-v4-stackcard strong {
+    display:block;
+    color:var(--accent);
+    font-size:.88rem;
+}
+
+.rs-v4-stackcard small {
+    display:block;
+    color:var(--sub);
+    font-size:.72rem;
+    margin-top:4px;
+}
+
+.rs-v4-caption {
+    grid-column:1/-1;
+    text-align:center;
+    color:var(--sub);
+    font-size:.73rem;
+}
+
+.rs-mobile-v3 .rs-section {
+    margin-top:30px;
+}
+
+.rs-mobile-v3 .rs-section h2 {
+    font-size:clamp(1.5rem,2.3vw,2rem);
+    margin-bottom:16px;
+}
+
+.rs-mobile-v3 .rs-card {
+    border-radius:14px;
+    padding:20px;
+    transition:border-color .2s,box-shadow .2s;
+}
+
+.rs-mobile-v3 .rs-card:hover {
+    border-color:var(--accent);
+    box-shadow:0 8px 24px #1555bd12;
+}
+
+.rs-mobile-v3 .rs-card h3 {
+    font-size:1.08rem;
+}
+
+@media(max-width:900px) {
+
+    .rs-mobile-v3 .rs-v4-intro {
+        grid-template-columns:1fr;
+        gap:24px;
+    }
+
+    .rs-v4-visual {
+        max-width:100%;
+    }
+
+}
+
+@media(max-width:540px) {
+
+    .rs-mobile-v3 {
+        padding-top:14px;
+    }
+
+    .rs-mobile-v3 .rs-v4-intro {
+        padding:19px;
+        border-radius:15px;
+    }
+
+    .rs-v4-copy h1 {
+        font-size:1.95rem;
+    }
+
+    .rs-v4-description {
+        font-size:.94rem;
+    }
+
+    .rs-v4-visual {
+        gap:10px;
+        padding:12px;
+    }
+
+    .rs-v4-stackcard {
+        padding:10px 8px;
+    }
+
+    .rs-v4-stackcard strong {
+        font-size:.77rem;
+    }
+
+    .rs-v4-stackcard small {
+        font-size:.65rem;
+    }
+
+    .rs-v4-stackcard:before {
+        width:7px;
+    }
+
+    .rs-mobile-v3 .rs-section {
+        margin-top:24px;
+    }
+
+}
+
+</style>
 </head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="/" aria-label="RaviStack home"><span class="brand-mark">R<span>.</span></span><span>RaviStack<small>by Ravi Kumar</small></span></a><button id="nav-toggle" class="icon-button menu-toggle" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">Menu</button><nav id="site-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/about">About</a><a href="/services" aria-current="page">Services</a><a href="/projects">Projects</a><a href="/skills">Skills</a><a href="/experience">Experience</a><a href="/contact">Contact</a><a class="mobile-nav-whatsapp" href="https://wa.me/918210115031" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav><div class="nav-actions"><button id="theme" class="icon-button" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button><a class="button primary" href="/contact#enquiry" aria-label="Request a Quote"><span class="quote-full">Request a Quote</span><span class="quote-short">Quote</span></a></div></div></header><main id="main" class="rs-mobile-v3">
 
-    <section class="container page-intro">
+    <section class="container rs-v4-intro">
 
-    <p class="eyebrow">Services / Mobile Development</p>
+    <div class="rs-v4-copy">
 
-    <h1>Android &amp; Mobile App Development</h1>
+        <p class="eyebrow">Mobile App Development</p>
 
-    <p class="intro-copy">
-        Custom Android applications, website-to-app solutions,
-        PHP and MySQL backends, Firebase and REST API integration.
-    </p>
+        <h1>Android &amp; Mobile App Development</h1>
 
-    <div class="rs-actions">
+        <p class="rs-v4-description">
+            Develop custom mobile applications connected to
+            powerful backends, Firebase, REST APIs and
+            your existing business website.
+        </p>
 
-        <a class="button primary"
-           href="/contact?service=mobile#enquiry">
-            Request a Quote
-        </a>
+        <div class="rs-v4-tech">
+            <span>Android Studio</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>Firebase</span>
+            <span>REST APIs</span>
+        </div>
 
-        <a class="button secondary"
-           href="https://www.fiverr.com/ravi_11234/develop-android-and-ios-mobile-apps"
-           target="_blank" rel="noopener noreferrer">
-            Hire on Fiverr
-        </a>
+        <div class="rs-actions">
 
-        <a class="button secondary"
-           href="#android-checklist">
-            Development Checklist
+            <a class="button primary"
+               href="/contact?service=mobile#enquiry">
+                Request a Quote
+            </a>
+
+            <a class="button rs-v4-fiverr"
+               href="https://www.fiverr.com/ravi_11234/develop-android-and-ios-mobile-apps"
+               target="_blank" rel="noopener noreferrer">
+                Hire on Fiverr
+            </a>
+
+        </div>
+
+        <a class="rs-v4-guide" href="#android-checklist">
+            Explore the development checklist &rarr;
         </a>
 
     </div>
+
+    <aside class="rs-v4-visual"
+           aria-label="Illustrative Android application architecture">
+
+        <div class="rs-v4-device">
+
+            <div class="rs-v4-screen">
+
+                <div class="rs-v4-camera"></div>
+
+                <div class="rs-v4-appbar">
+                    <strong>My App</strong>
+                    <span>Mobile workspace</span>
+                </div>
+
+                <div class="rs-v4-welcome">
+                    <strong>Welcome</strong>
+                    <small>Explore your application</small>
+                </div>
+
+                <div class="rs-v4-appcard">
+                    <b>Services</b>
+                    <small>Browse and explore</small>
+                </div>
+
+                <div class="rs-v4-appcard">
+                    <b>My Profile</b>
+                    <small>Manage your account</small>
+                </div>
+
+                <div class="rs-v4-appcard">
+                    <b>Notifications</b>
+                    <small>Stay connected</small>
+                </div>
+
+                <div class="rs-v4-homebar"></div>
+
+            </div>
+
+        </div>
+
+        <div class="rs-v4-stack">
+
+            <div class="rs-v4-stackcard">
+                <strong>REST APIs</strong>
+                <small>App connectivity</small>
+            </div>
+
+            <div class="rs-v4-stackcard">
+                <strong>PHP &amp; MySQL</strong>
+                <small>Backend and data</small>
+            </div>
+
+            <div class="rs-v4-stackcard">
+                <strong>Firebase</strong>
+                <small>App integrations</small>
+            </div>
+
+        </div>
+
+        <span class="rs-v4-caption">
+            Illustrative application architecture
+        </span>
+
+    </aside>
 
 </section>
 
