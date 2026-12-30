@@ -461,6 +461,270 @@
 }
 
 </style>
+<style id="rs-compact-responsive-v1">
+
+/* Compact premium introduction */
+
+.rs-v4-intro {
+    padding:clamp(20px,2.4vw,32px) !important;
+    gap:24px !important;
+    align-items:center;
+}
+
+.rs-v4-copy {
+    min-width:0;
+}
+
+.rs-v4-copy h1 {
+    font-size:clamp(1.85rem,2.8vw,2.5rem) !important;
+    line-height:1.14;
+    margin:9px 0 12px;
+}
+
+.rs-v4-description {
+    font-size:.96rem;
+    line-height:1.6;
+}
+
+.rs-v4-tech {
+    margin-top:13px;
+    gap:6px;
+}
+
+.rs-v4-tech span {
+    font-size:.76rem;
+    padding:5px 9px;
+}
+
+.rs-v4-copy .rs-actions {
+    margin-top:18px;
+}
+
+.rs-v4-guide {
+    margin-top:12px;
+}
+
+/* Compact smartphone illustration */
+
+.rs-v4-visual {
+    padding:18px !important;
+    gap:14px !important;
+    min-width:0;
+}
+
+.rs-v4-device {
+    max-width:145px !important;
+    padding:5px;
+    border-radius:22px;
+    min-width:0;
+}
+
+.rs-v4-screen {
+    padding:6px;
+    border-radius:15px;
+}
+
+.rs-v4-camera {
+    height:5px;
+    width:30px;
+    margin-bottom:6px;
+}
+
+.rs-v4-appbar {
+    padding:10px 7px;
+}
+
+.rs-v4-appbar strong {
+    font-size:.85rem;
+}
+
+.rs-v4-appbar span {
+    font-size:.56rem;
+}
+
+.rs-v4-welcome {
+    padding:8px 2px;
+}
+
+.rs-v4-welcome strong {
+    font-size:.73rem;
+}
+
+.rs-v4-welcome small {
+    font-size:.58rem;
+}
+
+.rs-v4-appcard {
+    padding:8px 7px;
+    margin-bottom:6px;
+}
+
+.rs-v4-appcard b {
+    font-size:.69rem;
+}
+
+.rs-v4-appcard small {
+    font-size:.56rem;
+}
+
+.rs-v4-homebar {
+    margin:8px auto 3px;
+}
+
+.rs-v4-stack {
+    gap:10px;
+}
+
+.rs-v4-stackcard {
+    padding:12px 10px;
+    min-width:0;
+}
+
+.rs-v4-stackcard strong {
+    font-size:.85rem;
+    overflow-wrap:anywhere;
+}
+
+.rs-v4-stackcard small {
+    font-size:.69rem;
+    line-height:1.4;
+}
+
+.rs-v4-caption {
+    font-size:.68rem;
+}
+
+/* Related projects */
+
+.rs-jobtm-android-base .project-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.rs-jobtm-android-base .section {
+    padding-top:32px;
+}
+
+/* Tablet optimization */
+
+@media(max-width:900px) {
+
+    .rs-v4-intro {
+        grid-template-columns:1fr !important;
+        gap:20px !important;
+    }
+
+    .rs-v4-visual {
+        width:100%;
+        max-width:100%;
+    }
+
+    .rs-v4-copy h1 {
+        font-size:2rem !important;
+    }
+
+}
+
+/* Mobile optimization */
+
+@media(max-width:540px) {
+
+    .rs-mobile-v3,
+    .rs-jobtm-android-base {
+        padding-top:12px !important;
+    }
+
+    .rs-v4-intro {
+        padding:16px !important;
+        gap:18px !important;
+        border-radius:16px !important;
+    }
+
+    .rs-v4-copy h1 {
+        font-size:1.75rem !important;
+        line-height:1.2;
+    }
+
+    .rs-v4-description {
+        font-size:.9rem;
+        line-height:1.55;
+    }
+
+    .rs-v4-copy .rs-actions {
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:8px;
+    }
+
+    .rs-v4-copy .rs-actions a {
+        display:flex;
+        min-width:0;
+        justify-content:center;
+        align-items:center;
+        white-space:normal;
+        text-align:center;
+        padding:10px 8px;
+        font-size:.82rem;
+        line-height:1.35;
+        min-height:44px;
+    }
+
+    .rs-v4-visual {
+        grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+        gap:9px !important;
+        padding:11px !important;
+        border-radius:13px;
+    }
+
+    .rs-v4-device {
+        max-width:125px !important;
+        width:100%;
+    }
+
+    .rs-v4-stackcard {
+        padding:9px 7px;
+    }
+
+    .rs-v4-stackcard strong {
+        font-size:.73rem;
+    }
+
+    .rs-v4-stackcard small {
+        font-size:.62rem;
+    }
+
+    .rs-v4-stackcard:before {
+        width:5px;
+    }
+
+    .rs-mobile-v3 .rs-grid,
+    .rs-jobtm-android-base .rs-grid,
+    .rs-jobtm-android-base .project-grid {
+        grid-template-columns:1fr !important;
+    }
+
+    .rs-jobtm-android-base .section {
+        padding-top:25px;
+    }
+
+}
+
+@media(max-width:360px) {
+
+    .rs-v4-copy .rs-actions {
+        grid-template-columns:1fr;
+    }
+
+    .rs-v4-intro {
+        padding:13px !important;
+    }
+
+    .rs-v4-device {
+        max-width:108px !important;
+    }
+
+}
+
+</style>
 </head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="/" aria-label="RaviStack home"><span class="brand-mark">R<span>.</span></span><span>RaviStack<small>by Ravi Kumar</small></span></a><button id="nav-toggle" class="icon-button menu-toggle" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">Menu</button><nav id="site-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/about">About</a><a href="/services" aria-current="page">Services</a><a href="/projects">Projects</a><a href="/skills">Skills</a><a href="/experience">Experience</a><a href="/contact">Contact</a><a class="mobile-nav-whatsapp" href="https://wa.me/918210115031" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav><div class="nav-actions"><button id="theme" class="icon-button" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button><a class="button primary" href="/contact#enquiry" aria-label="Request a Quote"><span class="quote-full">Request a Quote</span><span class="quote-short">Quote</span></a></div></div></header><main id="main" class="rs-mobile-v3">
 
     <section class="container rs-v4-intro">
