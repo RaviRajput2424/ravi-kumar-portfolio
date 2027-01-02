@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ravistack.pages.dev/about</loc>
@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://ravistack.pages.dev/astro-buddy</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/cloud</loc>
   </url>
@@ -23,16 +23,16 @@
   </url>
   <url>
     <loc>https://ravistack.pages.dev/ikylin</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/</loc>
   </url>
   <url>
     <loc>https://ravistack.pages.dev/jobtm-android</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/jobtm</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/maintenance</loc>
   </url>
@@ -56,13 +56,13 @@
   </url>
   <url>
     <loc>https://ravistack.pages.dev/white-force</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/yoobuy</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/jobtm-ios</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://ravistack.pages.dev/guides</loc>
   </url>
